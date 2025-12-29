@@ -1,0 +1,203 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html, body{
+    background-image: url("pic.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+     background-color: silver;
+}
+
+/* Nav section start here */
+
+header{
+    width: 100%;
+    height: 3rem;
+    color: aliceblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+    flex-wrap: wrap;
+    padding: 1rem;
+
+}
+
+.hero{
+    flex-wrap: wrap;
+}
+.logo{
+    color:chocolate;
+    text-decoration: none;
+    font-size: 2.5rem;
+    font-weight: 750;
+
+}
+
+nav a{
+    text-decoration: none;
+    color: antiquewhite;
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-left: 2rem;
+
+}
+
+nav a:hover{
+color: chocolate;
+}
+
+/* Nav section ends here */
+
+  /* Hero section start here */
+
+section{
+    height: 36rem;
+    width: 100%;
+    border: 1px solid transparent;
+    color: antiquewhite;
+
+}
+
+
+#home{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+}
+#home h2{
+    font-size: 2rem;
+}
+
+#home span{
+  color: chocolate;
+}
+
+#home button{
+  width: 5rem;
+padding: 0.3rem 1rem;
+border-radius: 0.2rem;
+border:transparent  ;
+background-color: chocolate;
+color: antiquewhite;
+margin-top: 1rem;
+}
+
+#home button:hover{
+    background-color: antiquewhite;
+    color: black;
+    cursor: pointer;
+    
+}
+
+/* Hero section ends here */
+
+  /* Skills section start here */
+
+  .fir{
+   display: flex;
+   justify-content: center;
+   color:chocolate;
+   font-size: 1.4rem;
+   margin-bottom: 2rem;
+  }
+
+.box{
+    height: 17rem;
+    width: 17rem;
+    background:transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    
+}
+
+.box i{
+    font-size: 3rem;
+    color: chocolate;
+    margin-bottom: 1rem;
+}
+
+
+#skills{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center; 
+    flex-wrap: wrap;
+}
+
+.para{
+    color: chocolate;
+    font-weight: 600;
+}
+
+/* skills section ends here */
+
+/* About section starts here */
+.about-section{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    margin: 1rem;
+    flex-wrap: wrap;
+    margin-top: 6rem ;
+}
+
+.about-text{
+    width: 33rem;
+}
+    
+.about-text h2{
+    color: chocolate;
+    font-size: 2rem;
+}
+
+.about-text p{
+    color: grey;
+    line-height: 1.6;
+}
+
+.about-pic img{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* About section ends here */
+
+#contact{
+    height: 8rem;
+    width: 100%;
+
+}
+
+.ft{
+    display: flex;
+    justify-content: center;
+    color: chocolate;
+    font-weight: 600;
+    font-size: 1.3rem;
+
+}
+
+.ft i{
+    font-size: 0.9rem;
+}
+
+.fi{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    gap: 1rem;
+    color: chocolate;
+    font-size: 1.3rem;
